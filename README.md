@@ -6,12 +6,13 @@ PS2版IIDXで17 SIRIUS以降の機能を使えるようにするパッチです
 PCSX2,OPLでの動作を確認済
 
 ## 現在の対応状況
+12 HAPPY SKY
 13 DistorteD  
 14 GOLD  
 15 DJ TROOPERS  
 16 EMPRESS + PREMIUM BEST
 
-12以前の作品、EMPRESS MEGAMIXやIIDX CS Archiveも対応予定です（8th以前、特に5th以前の作品はできる範囲でやります）   
+11以前の作品も対応予定です（8th以前、特に5th以前の作品はできる範囲でやります）   
 US版は未定です
 
 ## 追加機能
